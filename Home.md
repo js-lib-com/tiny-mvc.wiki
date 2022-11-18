@@ -37,3 +37,5 @@ Legacy MVC service is provided by tiny-mvc module and need to be included into p
 ```
 
 - [MVC Resource Servlet](MVC-Resource-Servlet)
+- [MVC Locale](MVC-Locale)
+
